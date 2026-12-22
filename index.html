@@ -409,7 +409,6 @@ window.KONFIG = {
     // ===== FOTO GALERI (dipakai galeri bergerak & halaman Selengkapnya) =====
     // Isi nama: '' kalau mau diberi keterangan. posisi = bagian foto yang diutamakan saat dipotong.
     const daftarFoto = [
-      { id: 'WhatsApp Image 2026-12-05 at 16.12.13', file: 'foto/WhatsApp Image 2026-12-05 at 16.12.13.jpeg', k: 'zps7061b', nama: '', posisi: '50% 40%' },
       { id: 'WhatsApp Image 2026-12-05 at 16.12.24 (1)', file: 'foto/WhatsApp Image 2026-12-05 at 16.12.24 (1).jpeg', k: '1qgn8wq1f', nama: '', posisi: '50% 40%' },
       { id: 'WhatsApp Image 2026-12-05 at 16.12.24 (2)', file: 'foto/WhatsApp Image 2026-12-05 at 16.12.24 (2).jpeg', k: 'csftzv1f', nama: '', posisi: '50% 40%' },
       { id: 'WhatsApp Image 2026-12-05 at 16.12.24 (3)', file: 'foto/WhatsApp Image 2026-12-05 at 16.12.24 (3).jpeg', k: 'y5ch241f', nama: '', posisi: '50% 40%' },
@@ -735,6 +734,31 @@ window.KONFIG = {
       { id: 'NYATE_5', file: 'foto/NYATE_5.jpg', k: 'gdxj911j03', nama: '', posisi: '50% 50%' },
     ];
 
+    // ===== FOTO KEPENGURUSAN IST (tombol filter Kepengurusan IST di galeri selengkapnya) =====
+    const daftarIST = [
+      { id: 'ist-abdillah-hammam-m', file: 'foto/abdillah-hammam-m.jpg', k: 'bt00g3u', nama: 'Abdillah Hammam M', posisi: '50% 35%' },
+      { id: 'ist-abdurahman-bilal', file: 'foto/abdurahman-bilal.jpg', k: '1v1z8wut', nama: 'Abdurahman Bilal', posisi: '50% 35%' },
+      { id: 'ist-ahmad-syahid', file: 'foto/ahmad-syahid.jpg', k: '1d46f7op', nama: 'Ahmad Syahid', posisi: '50% 35%' },
+      { id: 'ist-alfatih-nur-qolbi', file: 'foto/alfatih-nur-qolbi.jpg', k: '1gtc9mhu', nama: 'Alfatih Nur Qolbi', posisi: '50% 35%' },
+      { id: 'ist-azzam-al-hadid', file: 'foto/azzam-al-hadid.jpg', k: 'bh74our', nama: 'Azzam Al Hadid', posisi: '50% 35%' },
+      { id: 'ist-dianov-djuang-a-a', file: 'foto/dianov-djuang-a-a.jpg', k: 'x0215pu', nama: 'Dianov Djuang A.A', posisi: '50% 35%' },
+      { id: 'ist-goldy-muhammad-a', file: 'foto/goldy-muhammad-a.jpg', k: '10x1cket', nama: 'Goldy Muhammad A', posisi: '50% 35%' },
+      { id: 'ist-hafidz-afif-ibrahim', file: 'foto/hafidz-afif-ibrahim.jpg', k: '8931vgw', nama: 'Hafidz Afif Ibrahim', posisi: '50% 35%' },
+      { id: 'ist-ichwan-maulana-al-amin', file: 'foto/ichwan-maulana-al-amin.jpg', k: 'p43a0cz', nama: 'Ichwan Maulana Al Amin', posisi: '50% 35%' },
+      { id: 'ist-irfan-fawwaz-h', file: 'foto/irfan-fawwaz-h.jpg', k: '1558xssr', nama: 'Irfan Fawwaz H', posisi: '50% 35%' },
+      { id: 'ist-muh-agra-adhyasta', file: 'foto/muh-agra-adhyasta.jpg', k: '1lbdbhku', nama: 'Muh Agra Adhyasta', posisi: '50% 35%' },
+      { id: 'ist-muhammad-fatih-farhat', file: 'foto/muhammad-fatih-farhat.jpg', k: '1ydqqwwy', nama: 'Muhammad Fatih Farhat', posisi: '50% 35%' },
+      { id: 'ist-muhammad-najih-i', file: 'foto/muhammad-najih-i.jpg', k: '1g08gflt', nama: 'Muhammad Najih I', posisi: '50% 35%' },
+      { id: 'ist-muhammad-nur-salim', file: 'foto/muhammad-nur-salim.jpg', k: '1ljh7k9v', nama: 'Muhammad Nur Salim', posisi: '50% 35%' },
+      { id: 'ist-muhammad-saiful-r', file: 'foto/muhammad-saiful-r.jpg', k: 'am202cu', nama: 'Muhammad Saiful R', posisi: '50% 35%' },
+      { id: 'ist-mujahid-al-abiyyu', file: 'foto/mujahid-al-abiyyu.jpg', k: '1u6z5g6u', nama: 'Mujahid Al Abiyyu', posisi: '50% 35%' },
+      { id: 'ist-naufal-abdurrahman-m', file: 'foto/naufal-abdurrahman-m.jpg', k: '1olf1bxx', nama: 'Naufal Abdurrahman M', posisi: '50% 35%' },
+      { id: 'ist-rava-darmawan', file: 'foto/rava-darmawan.jpg', k: 'awcfp8q', nama: 'Rava Darmawan', posisi: '50% 35%' },
+      { id: 'ist-shaqila-rezky-syahbana', file: 'foto/shaqila-rezky-syahbana.jpg', k: 'ujkcnnz', nama: 'Shaqila Rezky Syahbana', posisi: '50% 35%' },
+      { id: 'ist-usamah-izzul-haq', file: 'foto/usamah-izzul-haq.jpg', k: 'bg5nhnt', nama: 'Usamah Izzul Haq', posisi: '50% 35%' },
+      { id: 'WhatsApp Image 2026-12-05 at 16.12.13', file: 'foto/WhatsApp Image 2026-12-05 at 16.12.13.jpeg', k: 'zps7061b', nama: '', posisi: '50% 40%' },
+    ];
+
     // ===== Helper foto: thumbnail ringan di grid, foto penuh saat diperbesar, keterangan =====
     function ketItem(item) {
       const d = (window.KONFIG && KONFIG.KETERANGAN && KONFIG.KETERANGAN[item.id]) || {};
@@ -932,7 +956,7 @@ window.KONFIG = {
       const lebar = tinggi * rasio;
       pasangSrcZoom(img);
       z.style.objectPosition = img.style.objectPosition;
-      daftarZoom = Array.from(document.querySelectorAll((!img.closest('#gridPengurus') && (filterAktif === 'favorit' || filterAktif === 'nyate')) ? '#gridBaru img' : '#gridBaru img, #gridPengurus img')).filter(function (x) { return x.closest('.fotoBaru').style.display !== 'none'; });
+      daftarZoom = Array.from(document.querySelectorAll((!img.closest('#gridPengurus') && (filterAktif === 'favorit' || filterAktif === 'nyate' || filterAktif === 'ist')) ? '#gridBaru img' : '#gridBaru img, #gridPengurus img')).filter(function (x) { return x.closest('.fotoBaru').style.display !== 'none'; });
       nomorZoom = daftarZoom.findIndex(function (x) { return x.src === img.src; });
       perbaruiPanel();
       $('zoom').classList.remove('jalan');
@@ -1222,18 +1246,22 @@ window.KONFIG = {
       const grid = $('gridBaru');
       grid.textContent = '';
       if (pilih === 'favorit') {
-        daftarFoto.concat(daftarNyate).forEach(function (item) {
+        daftarFoto.concat(daftarNyate, daftarIST).forEach(function (item) {
           if (item.poster || !favorit.has(kunciItem(item))) return;
           grid.appendChild(buatKartu(item));
         });
       } else if (pilih === 'nyate') {
         daftarNyate.forEach(function (item) { grid.appendChild(buatKartu(item)); });
+      } else if (pilih === 'ist') {
+        daftarIST.forEach(function (item) { grid.appendChild(buatKartu(item)); });
       } else {
         daftarFoto.forEach(function (item) {
           if (item.poster) return;
           if (pilih !== 'semua' && item.kat !== pilih) return;
           grid.appendChild(buatKartu(item));
         });
+        // "Semua" juga memuat foto dari tombol Nyate dan Kepengurusan IST
+        if (pilih === 'semua') daftarNyate.concat(daftarIST).forEach(function (item) { grid.appendChild(buatKartu(item)); });
       }
       cekKosongFavorit();
       document.querySelectorAll('#filterBaru .chip').forEach(function (c) {
@@ -1246,7 +1274,7 @@ window.KONFIG = {
     const adaLapangan = daftarFoto.some(function (f) { return f.kat === 'lapangan'; });
     kategori.forEach(function (k) {
       if (k[0] === 'lapangan' && !adaLapangan) return;
-      const jumlah = daftarFoto.filter(function (f) { return !f.poster && (k[0] === 'semua' || f.kat === k[0]); }).length;
+      const jumlah = daftarFoto.filter(function (f) { return !f.poster && (k[0] === 'semua' || f.kat === k[0]); }).length + (k[0] === 'semua' ? daftarNyate.length + daftarIST.length : 0);
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'chip';
@@ -1262,6 +1290,15 @@ window.KONFIG = {
       a.dataset.kat = 'nyate';
       a.innerHTML = 'Nyate<small>' + daftarNyate.length + '</small>';
       a.addEventListener('click', function () { isiGrid('nyate'); });
+      $('filterBaru').appendChild(a);
+    })();
+    (function () {
+      const a = document.createElement('button');
+      a.type = 'button';
+      a.className = 'chip';
+      a.dataset.kat = 'ist';
+      a.innerHTML = 'Kepengurusan IST<small>' + daftarIST.length + '</small>';
+      a.addEventListener('click', function () { isiGrid('ist'); });
       $('filterBaru').appendChild(a);
     })();
     (function () {
