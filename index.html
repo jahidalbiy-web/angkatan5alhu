@@ -264,6 +264,64 @@
   .kartuUltah button { margin-top: 10px; padding: 4px 14px; font-size: 14px; letter-spacing: 2px; border-width: 1px; }
   .kartuUltah.hariIni { border-color: var(--aksen); box-shadow: 0 0 24px rgba(var(--aksen-rgb), 0.3); }
   #ultahNanti { margin: 0 0 16px; }
+
+  /* Buku tamu */
+  #bukuTamu { justify-content: flex-start; padding-top: 80px; padding-bottom: 80px; }
+  .kotakTamu { width: min(640px, 100%); display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+  .kotakTamu input, .kotakTamu textarea { width: 100%; }
+  textarea { font-family: inherit; font-size: 20px; letter-spacing: 2px; color: var(--teks); background: var(--panel); border: 2px solid var(--aksen); border-radius: 22px; padding: 14px 24px; outline: none; resize: vertical; min-height: 120px; text-align: left; transition: box-shadow 0.25s; }
+  .kotakTamu input:focus, .kotakTamu textarea:focus { box-shadow: 0 0 20px rgba(var(--aksen-rgb), 0.35); }
+  .jebak { position: absolute !important; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+  .barisTamu { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  #hitungTamu { font-size: 16px; letter-spacing: 2px; opacity: 0.7; }
+  #statusTamu { min-height: 24px; margin: 0; font-size: 18px; letter-spacing: 2px; opacity: 1; }
+  #statusTamu.galat { color: #ff8a80; }
+  #statusTamu.sukses { color: var(--aksen); }
+  #catatanTamu { max-width: 640px; font-size: 16px; letter-spacing: 1px; margin-bottom: 16px; }
+  #daftarTamu { width: min(640px, 100%); display: flex; flex-direction: column; gap: 14px; margin: 8px 0 20px; }
+  .pesanTamu { text-align: left; padding: 16px 22px; border: 1px solid rgba(var(--aksen-rgb), 0.4); border-radius: 18px; background: var(--panel); }
+  .pesanTamu .kepala { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+  .pesanTamu .nama { font-size: 24px; letter-spacing: 2px; color: var(--aksen); overflow-wrap: anywhere; }
+  .pesanTamu .waktu { font-size: 15px; letter-spacing: 1px; opacity: 0.6; }
+  .pesanTamu .isi { margin: 0; font-size: 20px; letter-spacing: 1px; line-height: 1.35; opacity: 0.95; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .kosongTamu { margin: 0; opacity: 0.7; }
+  .aksiTamu { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+  .utas { display: flex; flex-direction: column; gap: 10px; }
+  .balasan { display: flex; flex-direction: column; gap: 10px; margin-left: 14px; padding-left: 16px; border-left: 2px solid rgba(var(--aksen-rgb), 0.35); }
+  .pesanTamu.balas { background: rgba(var(--aksen-rgb), 0.05); border-radius: 16px; padding: 12px 18px; }
+  .pesanTamu.balas .nama { font-size: 20px; }
+  .pesanTamu.balas .isi { font-size: 18px; }
+  .tombolBalas { margin-top: 10px; padding: 4px 18px; font-size: 16px; letter-spacing: 2px; border-radius: 20px; }
+  .formBalas { margin: 0 0 4px; padding: 14px; border: 1px dashed rgba(var(--aksen-rgb), 0.5); border-radius: 18px; }
+  .formBalas textarea { min-height: 90px; }
+  .formBalas p { min-height: 22px; margin: 0; font-size: 18px; letter-spacing: 2px; opacity: 1; text-align: left; color: #ff8a80; }
+  .balasan[hidden] { display: none; }
+  .tombolTutup { align-self: flex-start; margin-left: 14px; padding: 2px 14px; font-size: 16px; letter-spacing: 1px; border-radius: 16px; border-color: rgba(var(--aksen-rgb), 0.45); }
+
+  .tombolHapus { margin-left: 8px; color: #ff8a80; border-color: #ff8a80; }
+
+  /* Komentar foto (di tampilan zoom) */
+  #komentarFoto { --aksen: #ffd700; --aksen-rgb: 255, 215, 0; --teks: #f5e6b8; --panel: rgba(255, 255, 255, 0.06); color: var(--teks); position: fixed; z-index: 45; display: flex; flex-direction: column; background: rgba(8, 8, 12, 0.97); border: 1px solid rgba(var(--aksen-rgb), 0.55); box-shadow: 0 0 40px rgba(0, 0, 0, 0.7); left: 0; right: 0; bottom: 0; max-height: 62vh; border-radius: 22px 22px 0 0; transform: translateY(105%); visibility: hidden; transition: transform 0.35s ease, visibility 0.35s; }
+  #komentarFoto.buka { transform: none; visibility: visible; }
+  @media (min-width: 1100px) { #komentarFoto { left: auto; top: 0; bottom: 0; width: 390px; max-height: none; border-radius: 22px 0 0 22px; transform: translateX(105%); } #komentarFoto.buka { transform: none; } }
+  .kfKepala { display: flex; align-items: center; justify-content: space-between; padding: 12px 18px 8px; }
+  .kfKepala strong { font-weight: normal; font-size: 26px; letter-spacing: 3px; color: var(--aksen); }
+  #kfTutup { width: 38px; height: 38px; padding: 0; border-radius: 50%; font-size: 22px; line-height: 1; }
+  #kfDaftar { flex: 1 1 auto; overflow-y: auto; padding: 4px 16px 8px; display: flex; flex-direction: column; gap: 12px; min-height: 80px; }
+  #kfForm { padding: 10px 16px 16px; border-top: 1px solid rgba(var(--aksen-rgb), 0.3); margin: 0; width: 100%; gap: 8px; }
+  #kfForm input, #kfForm textarea { font-size: 18px; padding: 8px 18px; }
+  #kfForm textarea { min-height: 64px; border-radius: 18px; }
+  #kfForm button[type=submit] { padding: 8px 22px; font-size: 18px; }
+  #kfStatus { min-height: 20px; margin: 0; font-size: 16px; letter-spacing: 1px; opacity: 1; }
+  #kfStatus.galat { color: #ff8a80; } #kfStatus.sukses { color: var(--aksen); }
+  #kfCatatan { margin: 0; padding: 0 18px 4px; font-size: 14px; letter-spacing: 1px; opacity: 0.7; }
+  #zoomKomentar { position: relative; }
+  #kfBadge { position: absolute; top: -5px; right: -5px; min-width: 19px; height: 19px; padding: 0 4px; border-radius: 10px; background: #ffd700; color: #000; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 19px; font-weight: bold; text-align: center; letter-spacing: 0; }
+  #zoom #zoomKomentar svg { width: 22px; height: 22px; fill: currentColor; display: block; }
+  #komentarFoto .pesanTamu .isi { font-size: 18px; }
+  #komentarFoto .pesanTamu .nama { font-size: 20px; }
+  #komentarFoto .pesanTamu.balas .nama { font-size: 18px; }
+  #komentarFoto .pesanTamu.balas .isi { font-size: 17px; }
 </style>
 </head>
 <body>
@@ -304,6 +362,27 @@
       <h2 class="muncul">Ulang Tahun</h2>
       <p class="muncul" id="ultahSub"></p>
       <div id="ultahDaftar"></div>
+    </section>
+
+    <section id="bukuTamu">
+      <h2 class="muncul">Buku Tamu</h2>
+      <p class="muncul" id="subTamu">tinggalkan pesan dan kesanmu, atau balas pesan temanmu</p>
+      <form id="formTamu" class="kotakTamu muncul" autocomplete="off" novalidate>
+        <input id="tamuNama" name="nama" placeholder="namamu" maxlength="30" aria-label="Nama">
+        <textarea id="tamuPesan" name="pesan" placeholder="tulis pesanmu..." maxlength="300" rows="4" aria-label="Pesan"></textarea>
+        <input id="tamuWeb" name="web" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" class="jebak">
+        <div class="barisTamu">
+          <span id="hitungTamu">0/300</span>
+          <button id="kirimTamu" type="submit">Kirim pesan</button>
+        </div>
+        <p id="statusTamu" role="status" aria-live="polite"></p>
+      </form>
+      <p id="catatanTamu" hidden>Mode uji: buku tamu belum tersambung ke Google Apps Script, jadi pesan hanya tersimpan di browser ini.</p>
+      <div id="daftarTamu" aria-live="polite"></div>
+      <div class="aksiTamu">
+        <button id="lagiTamu" type="button" hidden>Lihat lebih banyak</button>
+        <button id="muatTamu" type="button">Muat ulang</button>
+      </div>
     </section>
 
     <section>
@@ -371,9 +450,27 @@
       <button id="zoomPutar" class="zoomTombol" type="button" aria-label="Jeda pergantian otomatis" title="Jeda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
       <a id="unduhFoto" class="zoomTombol" href="#" download aria-label="Unduh foto" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.2l3.6-3.6 1.4 1.4-6 6-6-6 1.4-1.4 3.6 3.6zM5 18h14v2H5z"/></svg></a>
       <button id="zoomBagi" class="zoomTombol" type="button" aria-label="Bagikan foto" title="Bagikan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.1c-.8 0-1.5.3-2 .8l-7.1-4.2c.1-.2.1-.5.1-.7s0-.5-.1-.7L16 7.2c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .2 0 .5.1.7L8 9.8C7.5 9.3 6.8 9 6 9c-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7.2 4.2c-.1.2-.1.4-.1.6 0 1.6 1.3 2.9 2.9 2.9s2.9-1.3 2.9-2.9-1.3-2.9-2.9-2.9z"/></svg></button>
+      <button id="zoomKomentar" class="zoomTombol" type="button" aria-label="Komentar foto" aria-expanded="false" title="Komentar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><span id="kfBadge" hidden></span></button>
       <button id="zoomSuka" class="zoomTombol" type="button" aria-label="Sukai foto" aria-pressed="false" title="Suka">&#9825;</button>
       <button id="zoomBesar" class="zoomTombol" type="button" aria-label="Perbesar foto" title="Perbesar">&#43;</button>
     </div>
+  </div>
+
+  <!-- Komentar foto (muncul dari tombol di tampilan zoom) -->
+  <div id="komentarFoto" role="dialog" aria-label="Komentar foto">
+    <div class="kfKepala">
+      <strong id="kfJudul">Komentar</strong>
+      <button id="kfTutup" type="button" aria-label="Tutup komentar">&#215;</button>
+    </div>
+    <p id="kfCatatan" hidden>Mode uji: komentar hanya tersimpan di browser ini.</p>
+    <div id="kfDaftar" aria-live="polite"></div>
+    <form id="kfForm" class="kotakTamu" autocomplete="off" novalidate>
+      <input id="kfNama" placeholder="namamu" maxlength="30" aria-label="Nama">
+      <textarea id="kfPesan" placeholder="tulis komentar..." maxlength="300" rows="2" aria-label="Komentar"></textarea>
+      <input id="kfWeb" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" class="jebak">
+      <div class="barisTamu"><span id="kfHitung">0/300</span><button id="kfKirim" type="submit">Kirim</button></div>
+      <p id="kfStatus" role="status" aria-live="polite"></p>
+    </form>
   </div>
 
   <script>
@@ -958,6 +1055,7 @@ window.KONFIG = {
       $('unduhFoto').download = 'angkatan-5-' + (ada ? nomorZoom + 1 : 'foto') + '.jpg';
       segarkanSuka();
       perbaruiKet();
+      if (window.komentarFoto) window.komentarFoto.ubah(fotoPenuh());
       if (window.siapkanBlob) window.siapkanBlob();
     }
     function geserZoom(arah) {
@@ -980,6 +1078,7 @@ window.KONFIG = {
       aturUlangZoom();
       if (asalZoom) taruhDi(asalZoom.getBoundingClientRect());
       $('zoom').classList.remove('aktif');
+      if (window.komentarFoto) window.komentarFoto.tutup();
     }
     // Klik latar menutup; klik foto menutup juga (setelah jeda singkat), kecuali diketuk dua kali = perbesar / kembalikan
     $('zoom').addEventListener('click', function (e) {
@@ -1008,6 +1107,9 @@ window.KONFIG = {
       if (skala === 1 && Math.abs(dx) > 50) { waktuGeser = Date.now(); geserZoom(dx < 0 ? 1 : -1); }
     }, { passive: true });
     document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && window.komentarFoto && window.komentarFoto.terbuka()) { window.komentarFoto.tutup(); return; }
+      // Saat mengetik di kolom komentar, tombol panah / + / - / 0 tidak boleh menggeser atau memperbesar foto
+      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
       if (e.key === 'Escape') {
         if ($('zoom').classList.contains('aktif')) tutupZoom();
         else if (document.body.classList.contains('lihatBaru')) tutupHalamanBaru();
@@ -1772,5 +1874,631 @@ window.KONFIG = {
     ['pointerdown', 'keydown'].forEach(function (n) { document.addEventListener(n, mulaiPertama, true); });
   })();
   </script>
+<script>
+(function () {
+  // ===== PENGATURAN BUKU TAMU =====
+  // Tempel URL Web App Google Apps Script (berakhiran /exec) di antara tanda kutip.
+  // Kalau dikosongkan, buku tamu berjalan dalam mode uji (pesan hanya tersimpan di browser ini).
+  var URL_BUKU_TAMU = 'https://script.google.com/macros/s/AKfycbwIrFe8f78oMVH2WVnOVgaL2sVmFr6ylQHmqLEnoSMP39WTZ6Jh3npcpvAlt23ieLJwDg/exec';
+  window.URL_BUKU_TAMU = URL_BUKU_TAMU; // dipakai juga oleh komentar foto
+
+  // ===== MODE ADMIN =====
+  // Buka web dengan tambahan ?admin di ujung alamat. Kata sandi diperiksa di server (Apps Script), tidak disimpan di file ini.
+  var sandiAdmin = '';
+  if (/[?&]admin(=|&|$)/.test(window.location.search)) {
+    try { sandiAdmin = sessionStorage.getItem('sandiAdmin') || ''; } catch (e) {}
+    if (!sandiAdmin) sandiAdmin = window.prompt('Kata sandi admin:') || '';
+    try { sessionStorage.setItem('sandiAdmin', sandiAdmin); } catch (e) {}
+  }
+  window.pasangTombolHapus = function (kartu, item, foto, setelahHapus) {
+    if (!sandiAdmin) return;
+    var t = document.createElement('button');
+    t.type = 'button';
+    t.className = 'tombolBalas tombolHapus';
+    t.textContent = 'Hapus';
+    t.addEventListener('click', function () {
+      if (!window.confirm('Hapus pesan dari ' + item.nama + '?' + (item.induk ? '' : ' Semua balasannya ikut terhapus.'))) return;
+      t.disabled = true;
+      fetch(URL_BUKU_TAMU, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ aksi: 'hapus', id: item.id, foto: foto, sandi: sandiAdmin })
+      }).then(function (r) { return r.json(); }).then(function (h) {
+        if (h && h.ok) return setelahHapus();
+        t.disabled = false;
+        if (h && h.salahSandi) { sandiAdmin = ''; try { sessionStorage.removeItem('sandiAdmin'); } catch (e) {} }
+        window.alert((h && h.error) || 'Gagal menghapus.');
+      }).catch(function () { t.disabled = false; window.alert('Gagal menghapus. Periksa koneksi.'); });
+    });
+    kartu.appendChild(t);
+  };
+
+  var MAKS_NAMA = 30, MAKS_PESAN = 300, JEDA_KIRIM_MS = 30000, TAMPIL_AWAL = 8, WAKTU_HABIS_MS = 15000;
+
+  var form = document.getElementById('formTamu');
+  if (!form) return;
+  var inNama = document.getElementById('tamuNama');
+  var inPesan = document.getElementById('tamuPesan');
+  var inJebak = document.getElementById('tamuWeb');
+  var hitung = document.getElementById('hitungTamu');
+  var tombolKirim = document.getElementById('kirimTamu');
+  var status = document.getElementById('statusTamu');
+  var catatan = document.getElementById('catatanTamu');
+  var daftarEl = document.getElementById('daftarTamu');
+  var tombolLagi = document.getElementById('lagiTamu');
+  var tombolMuat = document.getElementById('muatTamu');
+
+  var semua = [];
+  var tampil = TAMPIL_AWAL;
+  var modeUji = !URL_BUKU_TAMU;
+  var formBalas = null;
+  var dibuka = {}; // utas yang balasannya sedang dibuka
+  if (modeUji) catatan.hidden = false;
+
+  function simpanLokal(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function bacaLokal(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+  function atur(el, teks, jenis) {
+    el.textContent = teks || '';
+    el.className = jenis || '';
+  }
+
+  function bersihNama(t) { return String(t || '').replace(/\s+/g, ' ').trim().slice(0, MAKS_NAMA); }
+  function bersihPesan(t) { return String(t || '').replace(/\r\n?/g, '\n').replace(/\n{3,}/g, '\n\n').trim().slice(0, MAKS_PESAN); }
+
+  function formatWaktu(w) {
+    var d = new Date(w);
+    if (isNaN(d.getTime())) return '';
+    return d.toLocaleString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+  }
+
+  function pasangToggle(tg, wadah, n, id) {
+    function segar() {
+      var b = !wadah.hidden;
+      tg.textContent = b ? '\u25BE Sembunyikan balasan' : '\u25B8 Lihat ' + n + ' balasan';
+      tg.setAttribute('aria-expanded', String(b));
+    }
+    tg.addEventListener('click', function () { wadah.hidden = !wadah.hidden; dibuka[id] = !wadah.hidden; segar(); });
+    segar();
+  }
+
+  function buatKartu(item, balasan, indukId) {
+    var kartu = document.createElement('article');
+    kartu.className = 'pesanTamu' + (balasan ? ' balas' : '');
+    var kepala = document.createElement('div');
+    kepala.className = 'kepala';
+    var nama = document.createElement('span');
+    nama.className = 'nama';
+    nama.textContent = item.nama;
+    var waktu = document.createElement('span');
+    waktu.className = 'waktu';
+    waktu.textContent = formatWaktu(item.waktu);
+    kepala.appendChild(nama);
+    kepala.appendChild(waktu);
+    var isi = document.createElement('p');
+    isi.className = 'isi';
+    isi.textContent = item.pesan;
+    var balas = document.createElement('button');
+    balas.type = 'button';
+    balas.className = 'tombolBalas';
+    balas.textContent = 'Balas';
+    balas.addEventListener('click', function () { bukaFormBalas(kartu, indukId, balasan ? item.nama : ''); });
+    kartu.appendChild(kepala);
+    kartu.appendChild(isi);
+    kartu.appendChild(balas);
+    window.pasangTombolHapus(kartu, item, '', muat);
+    return kartu;
+  }
+
+  function tutupFormBalas() {
+    if (formBalas && formBalas.parentNode) formBalas.parentNode.removeChild(formBalas);
+    formBalas = null;
+  }
+
+  function bukaFormBalas(kartu, indukId, sebut) {
+    var sudahDisini = formBalas && formBalas.previousSibling === kartu;
+    tutupFormBalas();
+    if (sudahDisini) return;
+    var f = document.createElement('form');
+    f.className = 'kotakTamu formBalas';
+    f.setAttribute('autocomplete', 'off');
+    f.noValidate = true;
+    var n = document.createElement('input');
+    n.placeholder = 'namamu';
+    n.maxLength = MAKS_NAMA;
+    n.setAttribute('aria-label', 'Nama');
+    n.value = bacaLokal('bukuTamuNama') || '';
+    var p = document.createElement('textarea');
+    p.placeholder = 'tulis balasanmu...';
+    p.maxLength = MAKS_PESAN;
+    p.rows = 3;
+    p.setAttribute('aria-label', 'Balasan');
+    if (sebut) p.value = '@' + sebut + ' ';
+    var j = document.createElement('input');
+    j.type = 'text'; j.tabIndex = -1; j.className = 'jebak'; j.setAttribute('aria-hidden', 'true'); j.autocomplete = 'off';
+    var baris = document.createElement('div');
+    baris.className = 'barisTamu';
+    var batal = document.createElement('button');
+    batal.type = 'button';
+    batal.textContent = 'Batal';
+    batal.addEventListener('click', tutupFormBalas);
+    var kirim = document.createElement('button');
+    kirim.type = 'submit';
+    kirim.textContent = 'Kirim balasan';
+    baris.appendChild(batal);
+    baris.appendChild(kirim);
+    var st = document.createElement('p');
+    st.setAttribute('role', 'status');
+    st.id = 'statusBalas';
+    f.appendChild(n); f.appendChild(p); f.appendChild(j); f.appendChild(baris); f.appendChild(st);
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      proses(n.value, p.value, indukId, j.value, kirim, st, function () { tutupFormBalas(); });
+    });
+    kartu.parentNode.insertBefore(f, kartu.nextSibling);
+    formBalas = f;
+    (sebut ? p : n.value ? p : n).focus();
+  }
+
+  function render() {
+    formBalas = null;
+    daftarEl.textContent = '';
+    var utama = semua.filter(function (x) { return !x.induk; });
+    var balasan = {};
+    semua.forEach(function (x) { if (x.induk) (balasan[x.induk] = balasan[x.induk] || []).push(x); });
+    if (!utama.length) {
+      var p = document.createElement('p');
+      p.className = 'kosongTamu';
+      p.textContent = 'belum ada pesan, jadilah yang pertama';
+      daftarEl.appendChild(p);
+      tombolLagi.hidden = true;
+      return;
+    }
+    utama.slice(0, tampil).forEach(function (item) {
+      var utas = document.createElement('div');
+      utas.className = 'utas';
+      utas.appendChild(buatKartu(item, false, item.id));
+      var anak = (balasan[item.id] || []).slice().sort(function (a, b) { return new Date(a.waktu) - new Date(b.waktu); });
+      if (anak.length) {
+        var wadah = document.createElement('div');
+        wadah.className = 'balasan';
+        anak.forEach(function (b) { wadah.appendChild(buatKartu(b, true, item.id)); });
+        wadah.hidden = !dibuka[item.id];
+        var tg = document.createElement('button');
+        tg.type = 'button';
+        tg.className = 'tombolTutup';
+        pasangToggle(tg, wadah, anak.length, item.id);
+        utas.appendChild(tg);
+        utas.appendChild(wadah);
+      }
+      daftarEl.appendChild(utas);
+    });
+    tombolLagi.hidden = utama.length <= tampil;
+  }
+
+  function denganWaktuHabis(url, opsi) {
+    var kendali = new AbortController();
+    var timer = setTimeout(function () { kendali.abort(); }, WAKTU_HABIS_MS);
+    opsi = opsi || {};
+    opsi.signal = kendali.signal;
+    return fetch(url, opsi).then(function (r) { clearTimeout(timer); return r.json(); },
+      function (e) { clearTimeout(timer); throw e; });
+  }
+
+  function bacaLokalDaftar() {
+    var data = [];
+    try { data = JSON.parse(bacaLokal('bukuTamuLokal') || '[]'); } catch (e) { data = []; }
+    return Array.isArray(data) ? data : [];
+  }
+
+  function ambilDaftar() {
+    if (modeUji) return Promise.resolve(bacaLokalDaftar());
+    return denganWaktuHabis(URL_BUKU_TAMU + (URL_BUKU_TAMU.indexOf('?') > -1 ? '&' : '?') + 'aksi=daftar&_=' + Date.now())
+      .then(function (hasil) {
+        if (!hasil || !hasil.ok || !Array.isArray(hasil.data)) throw new Error('format');
+        return hasil.data;
+      });
+  }
+
+  function muat() {
+    tombolMuat.disabled = true;
+    return ambilDaftar().then(function (data) {
+      semua = data.filter(function (x) { return x && x.id && x.nama && x.pesan; });
+      render();
+    }).catch(function () {
+      if (!semua.length) {
+        daftarEl.textContent = '';
+        var p = document.createElement('p');
+        p.className = 'kosongTamu';
+        p.textContent = 'pesan belum bisa dimuat, coba lagi nanti';
+        daftarEl.appendChild(p);
+      }
+      atur(status, 'Gagal memuat pesan. Periksa koneksi lalu tekan Muat ulang.', 'galat');
+    }).then(function () { tombolMuat.disabled = false; });
+  }
+
+  function kirimKeServer(nama, pesan, induk, jebak) {
+    if (modeUji) {
+      var data = bacaLokalDaftar();
+      var baru = { id: 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), nama: nama, pesan: pesan, waktu: new Date().toISOString(), induk: induk || '' };
+      data.unshift(baru);
+      simpanLokal('bukuTamuLokal', JSON.stringify(data.slice(0, 200)));
+      return Promise.resolve({ ok: true });
+    }
+    return denganWaktuHabis(URL_BUKU_TAMU, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ nama: nama, pesan: pesan, induk: induk || '', web: jebak || '' })
+    });
+  }
+
+  // Validasi + kirim. Dipakai oleh form utama dan form balasan.
+  function proses(namaMentah, pesanMentah, induk, jebak, tombol, statusEl, setelahSukses) {
+    var nama = bersihNama(namaMentah);
+    var pesan = bersihPesan(pesanMentah);
+    if (nama.length < 2) { atur(statusEl, 'Isi namamu dulu ya (minimal 2 huruf).', 'galat'); return; }
+    if (pesan.length < 3) { atur(statusEl, 'Pesannya terlalu pendek.', 'galat'); return; }
+    var terakhir = Number(bacaLokal('bukuTamuTerakhir')) || 0;
+    var sisa = JEDA_KIRIM_MS - (Date.now() - terakhir);
+    if (sisa > 0) { atur(statusEl, 'Tunggu ' + Math.ceil(sisa / 1000) + ' detik sebelum mengirim lagi.', 'galat'); return; }
+
+    tombol.disabled = true;
+    atur(statusEl, 'Mengirim...', '');
+    kirimKeServer(nama, pesan, induk, jebak).then(function (hasil) {
+      if (!hasil || !hasil.ok) throw new Error((hasil && hasil.error) || 'gagal');
+      simpanLokal('bukuTamuTerakhir', String(Date.now()));
+      simpanLokal('bukuTamuNama', nama);
+      atur(status, induk ? 'Balasanmu sudah terkirim!' : 'Terima kasih, pesanmu sudah terkirim!', 'sukses');
+      if (induk) dibuka[induk] = true;
+      if (setelahSukses) setelahSukses();
+      if (!induk) { inPesan.value = ''; hitung.textContent = '0/' + MAKS_PESAN; tampil = TAMPIL_AWAL; }
+      return muat();
+    }).catch(function (err) {
+      var m = err && err.message;
+      var tampilGalat = m && m !== 'gagal' && m !== 'format' && m !== 'Failed to fetch' && err.name !== 'AbortError' ? m : 'Belum terkirim. Coba lagi sebentar lagi.';
+      atur(statusEl, tampilGalat, 'galat');
+    }).then(function () { tombol.disabled = false; });
+  }
+
+  inPesan.addEventListener('input', function () {
+    hitung.textContent = inPesan.value.length + '/' + MAKS_PESAN;
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    proses(inNama.value, inPesan.value, '', inJebak.value, tombolKirim, status, null);
+  });
+
+  tombolLagi.addEventListener('click', function () { tampil += TAMPIL_AWAL; render(); });
+  tombolMuat.addEventListener('click', function () { atur(status, '', ''); tampil = TAMPIL_AWAL; muat(); });
+
+  var namaTersimpan = bacaLokal('bukuTamuNama');
+  if (namaTersimpan) inNama.value = namaTersimpan;
+  muat();
+})();
+</script>
+<script>
+(function () {
+  // Komentar foto memakai URL Apps Script yang sama dengan buku tamu (diatur di skrip Buku Tamu).
+  var URL_API = window.URL_BUKU_TAMU || '';
+  var MAKS_NAMA = 30, MAKS_PESAN = 300, JEDA_MS = 15000, WAKTU_HABIS_MS = 15000;
+
+  var panel = document.getElementById('komentarFoto');
+  var tombol = document.getElementById('zoomKomentar');
+  if (!panel || !tombol) return;
+  var judul = document.getElementById('kfJudul');
+  var badge = document.getElementById('kfBadge');
+  var daftarEl = document.getElementById('kfDaftar');
+  var form = document.getElementById('kfForm');
+  var inNama = document.getElementById('kfNama');
+  var inPesan = document.getElementById('kfPesan');
+  var inJebak = document.getElementById('kfWeb');
+  var hitung = document.getElementById('kfHitung');
+  var tombolKirim = document.getElementById('kfKirim');
+  var status = document.getElementById('kfStatus');
+
+  var modeUji = !URL_API;
+  if (modeUji) document.getElementById('kfCatatan').hidden = false;
+
+  var kunci = '';          // nama file foto yang sedang dibuka
+  var daftar = [];
+  var jumlah = {};         // jumlah komentar per foto
+  var dibuka = {};         // utas yang balasannya sedang dibuka
+  var formBalas = null;
+
+  function simpanLokal(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function bacaLokal(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function atur(el, teks, jenis) { el.textContent = teks || ''; el.className = jenis || ''; }
+  function bersihNama(t) { return String(t || '').replace(/\s+/g, ' ').trim().slice(0, MAKS_NAMA); }
+  function bersihPesan(t) { return String(t || '').replace(/\r\n?/g, '\n').replace(/\n{3,}/g, '\n\n').trim().slice(0, MAKS_PESAN); }
+  function formatWaktu(w) {
+    var d = new Date(w);
+    if (isNaN(d.getTime())) return '';
+    return d.toLocaleString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+  }
+
+  // "https://situs/foto/IMG_4851.jpg" -> "IMG_4851.jpg"
+  function kunciDariUrl(url) {
+    try {
+      var seg = new URL(url, window.location.href).pathname.split('/').pop();
+      return decodeURIComponent(seg);
+    } catch (e) { return ''; }
+  }
+
+  function segarBadge() {
+    var n = jumlah[kunci] || 0;
+    badge.hidden = !n;
+    badge.textContent = n > 99 ? '99+' : String(n || '');
+    judul.textContent = 'Komentar' + (n ? ' (' + n + ')' : '');
+  }
+
+  // ---------- Tampilan ----------
+  function pasangToggle(tg, wadah, n, id) {
+    function segar() {
+      var b = !wadah.hidden;
+      tg.textContent = b ? '\u25BE Sembunyikan balasan' : '\u25B8 Lihat ' + n + ' balasan';
+      tg.setAttribute('aria-expanded', String(b));
+    }
+    tg.addEventListener('click', function () { wadah.hidden = !wadah.hidden; dibuka[id] = !wadah.hidden; segar(); });
+    segar();
+  }
+
+  function buatKartu(item, balasan, indukId) {
+    var kartu = document.createElement('article');
+    kartu.className = 'pesanTamu' + (balasan ? ' balas' : '');
+    var kepala = document.createElement('div');
+    kepala.className = 'kepala';
+    var nama = document.createElement('span');
+    nama.className = 'nama';
+    nama.textContent = item.nama;
+    var waktu = document.createElement('span');
+    waktu.className = 'waktu';
+    waktu.textContent = formatWaktu(item.waktu);
+    kepala.appendChild(nama);
+    kepala.appendChild(waktu);
+    var isi = document.createElement('p');
+    isi.className = 'isi';
+    isi.textContent = item.pesan;
+    var balas = document.createElement('button');
+    balas.type = 'button';
+    balas.className = 'tombolBalas';
+    balas.textContent = 'Balas';
+    balas.addEventListener('click', function () { bukaFormBalas(kartu, indukId, balasan ? item.nama : ''); });
+    kartu.appendChild(kepala);
+    kartu.appendChild(isi);
+    kartu.appendChild(balas);
+    window.pasangTombolHapus(kartu, item, kunci, muat);
+    return kartu;
+  }
+
+  function tutupFormBalas() {
+    if (formBalas && formBalas.parentNode) formBalas.parentNode.removeChild(formBalas);
+    formBalas = null;
+  }
+
+  function bukaFormBalas(kartu, indukId, sebut) {
+    var sudahDisini = formBalas && formBalas.previousSibling === kartu;
+    tutupFormBalas();
+    if (sudahDisini) return;
+    var f = document.createElement('form');
+    f.className = 'kotakTamu formBalas';
+    f.setAttribute('autocomplete', 'off');
+    f.noValidate = true;
+    var n = document.createElement('input');
+    n.placeholder = 'namamu';
+    n.maxLength = MAKS_NAMA;
+    n.setAttribute('aria-label', 'Nama');
+    n.value = bacaLokal('bukuTamuNama') || '';
+    var p = document.createElement('textarea');
+    p.placeholder = 'tulis balasanmu...';
+    p.maxLength = MAKS_PESAN;
+    p.rows = 2;
+    p.setAttribute('aria-label', 'Balasan');
+    if (sebut) p.value = '@' + sebut + ' ';
+    var j = document.createElement('input');
+    j.type = 'text'; j.tabIndex = -1; j.className = 'jebak'; j.setAttribute('aria-hidden', 'true'); j.autocomplete = 'off';
+    var baris = document.createElement('div');
+    baris.className = 'barisTamu';
+    var batal = document.createElement('button');
+    batal.type = 'button';
+    batal.textContent = 'Batal';
+    batal.addEventListener('click', tutupFormBalas);
+    var kirim = document.createElement('button');
+    kirim.type = 'submit';
+    kirim.textContent = 'Kirim balasan';
+    baris.appendChild(batal);
+    baris.appendChild(kirim);
+    var st = document.createElement('p');
+    st.setAttribute('role', 'status');
+    f.appendChild(n); f.appendChild(p); f.appendChild(j); f.appendChild(baris); f.appendChild(st);
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      proses(n.value, p.value, indukId, j.value, kirim, st, tutupFormBalas);
+    });
+    kartu.parentNode.insertBefore(f, kartu.nextSibling);
+    formBalas = f;
+  }
+
+  function pesanKosong(teks) {
+    daftarEl.textContent = '';
+    var p = document.createElement('p');
+    p.className = 'kosongTamu';
+    p.textContent = teks;
+    daftarEl.appendChild(p);
+  }
+
+  function render() {
+    formBalas = null;
+    daftarEl.textContent = '';
+    var utama = daftar.filter(function (x) { return !x.induk; });
+    var balasan = {};
+    daftar.forEach(function (x) { if (x.induk) (balasan[x.induk] = balasan[x.induk] || []).push(x); });
+    if (!utama.length) { pesanKosong('belum ada komentar, jadilah yang pertama'); return; }
+    utama.forEach(function (item) {
+      var utas = document.createElement('div');
+      utas.className = 'utas';
+      utas.appendChild(buatKartu(item, false, item.id));
+      var anak = (balasan[item.id] || []).slice().sort(function (a, b) { return new Date(a.waktu) - new Date(b.waktu); });
+      if (anak.length) {
+        var wadah = document.createElement('div');
+        wadah.className = 'balasan';
+        anak.forEach(function (b) { wadah.appendChild(buatKartu(b, true, item.id)); });
+        wadah.hidden = !dibuka[item.id];
+        var tg = document.createElement('button');
+        tg.type = 'button';
+        tg.className = 'tombolTutup';
+        pasangToggle(tg, wadah, anak.length, item.id);
+        utas.appendChild(tg);
+        utas.appendChild(wadah);
+      }
+      daftarEl.appendChild(utas);
+    });
+  }
+
+  // ---------- Data ----------
+  function denganWaktuHabis(url, opsi) {
+    var kendali = new AbortController();
+    var timer = setTimeout(function () { kendali.abort(); }, WAKTU_HABIS_MS);
+    opsi = opsi || {};
+    opsi.signal = kendali.signal;
+    return fetch(url, opsi).then(function (r) { clearTimeout(timer); return r.json(); },
+      function (e) { clearTimeout(timer); throw e; });
+  }
+  function api(query) { return URL_API + (URL_API.indexOf('?') > -1 ? '&' : '?') + query + '&_=' + Date.now(); }
+
+  function petaLokal() {
+    var m = {};
+    try { m = JSON.parse(bacaLokal('komentarFotoLokal') || '{}'); } catch (e) { m = {}; }
+    return m && typeof m === 'object' ? m : {};
+  }
+
+  function ambilDaftar(k) {
+    if (modeUji) return Promise.resolve(petaLokal()[k] || []);
+    return denganWaktuHabis(api('aksi=komentar&foto=' + encodeURIComponent(k))).then(function (h) {
+      if (!h || !h.ok || !Array.isArray(h.data)) throw new Error('format');
+      return h.data;
+    });
+  }
+
+  function muat() {
+    var k = kunci;
+    if (!k) return Promise.resolve();
+    return ambilDaftar(k).then(function (data) {
+      if (k !== kunci) return;                       // fotonya sudah ganti
+      daftar = data.filter(function (x) { return x && x.id && x.nama && x.pesan; });
+      jumlah[k] = daftar.length;
+      segarBadge();
+      render();
+    }).catch(function () {
+      if (k !== kunci) return;
+      if (!daftar.length) pesanKosong('komentar belum bisa dimuat, coba lagi nanti');
+      atur(status, 'Gagal memuat komentar.', 'galat');
+    });
+  }
+
+  function muatJumlah() {
+    if (modeUji) {
+      var m = petaLokal();
+      Object.keys(m).forEach(function (k) { jumlah[k] = m[k].length; });
+      segarBadge();
+      return;
+    }
+    denganWaktuHabis(api('aksi=jumlah')).then(function (h) {
+      if (h && h.ok && h.data && typeof h.data === 'object') {
+        Object.keys(h.data).forEach(function (k) { if (!(k in jumlah) || jumlah[k] < h.data[k]) jumlah[k] = h.data[k]; });
+        segarBadge();
+      }
+    }).catch(function () {});
+  }
+
+  function kirimKeServer(nama, pesan, induk, jebak) {
+    if (modeUji) {
+      var m = petaLokal();
+      var arr = m[kunci] || [];
+      arr.push({ id: 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), nama: nama, pesan: pesan, waktu: new Date().toISOString(), induk: induk || '' });
+      m[kunci] = arr.slice(-200);
+      simpanLokal('komentarFotoLokal', JSON.stringify(m));
+      return Promise.resolve({ ok: true });
+    }
+    return denganWaktuHabis(URL_API, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ foto: kunci, nama: nama, pesan: pesan, induk: induk || '', web: jebak || '' })
+    });
+  }
+
+  function proses(namaMentah, pesanMentah, induk, jebak, tombolEl, statusEl, setelahSukses) {
+    var nama = bersihNama(namaMentah);
+    var pesan = bersihPesan(pesanMentah);
+    if (!kunci) { atur(statusEl, 'Foto belum dipilih.', 'galat'); return; }
+    if (nama.length < 2) { atur(statusEl, 'Isi namamu dulu ya (minimal 2 huruf).', 'galat'); return; }
+    if (pesan.length < 3) { atur(statusEl, 'Komentarnya terlalu pendek.', 'galat'); return; }
+    var terakhir = Number(bacaLokal('komentarFotoTerakhir')) || 0;
+    var sisa = JEDA_MS - (Date.now() - terakhir);
+    if (sisa > 0) { atur(statusEl, 'Tunggu ' + Math.ceil(sisa / 1000) + ' detik sebelum mengirim lagi.', 'galat'); return; }
+
+    var k = kunci;
+    tombolEl.disabled = true;
+    atur(statusEl, 'Mengirim...', '');
+    kirimKeServer(nama, pesan, induk, jebak).then(function (hasil) {
+      if (!hasil || !hasil.ok) throw new Error((hasil && hasil.error) || 'gagal');
+      simpanLokal('komentarFotoTerakhir', String(Date.now()));
+      simpanLokal('bukuTamuNama', nama);
+      jumlah[k] = (jumlah[k] || 0) + 1;
+      if (k === kunci) segarBadge();
+      if (induk) dibuka[induk] = true;
+      atur(status, induk ? 'Balasanmu terkirim!' : 'Komentarmu terkirim!', 'sukses');
+      if (setelahSukses) setelahSukses();
+      if (!induk) { inPesan.value = ''; hitung.textContent = '0/' + MAKS_PESAN; }
+      return muat();
+    }).catch(function (err) {
+      var m = err && err.message;
+      var teks = m && m !== 'gagal' && m !== 'format' && m !== 'Failed to fetch' && err.name !== 'AbortError' ? m : 'Belum terkirim. Coba lagi sebentar lagi.';
+      atur(statusEl, teks, 'galat');
+    }).then(function () { tombolEl.disabled = false; });
+  }
+
+  // ---------- Buka / tutup panel ----------
+  function terbuka() { return panel.classList.contains('buka'); }
+  function buka() {
+    panel.classList.add('buka');
+    tombol.setAttribute('aria-expanded', 'true');
+    atur(status, '', '');
+    muat();
+  }
+  function tutup() {
+    panel.classList.remove('buka');
+    tombol.setAttribute('aria-expanded', 'false');
+    tutupFormBalas();
+  }
+
+  // Dipanggil oleh tampilan zoom setiap kali foto berganti.
+  function ubah(url) {
+    var k = kunciDariUrl(url);
+    if (k === kunci) return;
+    kunci = k;
+    daftar = [];
+    dibuka = {};
+    tutupFormBalas();
+    atur(status, '', '');
+    segarBadge();
+    if (terbuka()) { pesanKosong('memuat...'); muat(); }
+  }
+
+  tombol.addEventListener('click', function (e) { e.stopPropagation(); if (terbuka()) tutup(); else buka(); });
+  document.getElementById('kfTutup').addEventListener('click', function (e) { e.stopPropagation(); tutup(); });
+  inPesan.addEventListener('input', function () { hitung.textContent = inPesan.value.length + '/' + MAKS_PESAN; });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    proses(inNama.value, inPesan.value, '', inJebak.value, tombolKirim, status, null);
+  });
+
+  var tersimpan = bacaLokal('bukuTamuNama');
+  if (tersimpan) inNama.value = tersimpan;
+
+  window.komentarFoto = { ubah: ubah, tutup: tutup, terbuka: terbuka };
+  muatJumlah();
+})();
+</script>
 </body>
 </html>
